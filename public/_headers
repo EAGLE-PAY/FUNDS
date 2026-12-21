@@ -1,0 +1,16 @@
+/app-version.json
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+  Access-Control-Allow-Origin: *
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+  Cache-Control: public, max-age=3600
+
+/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/dashboard.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/admin/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
